@@ -17,7 +17,7 @@ interface LocationPickerProps {
   onAddressChange: (address: string) => void;
   onLandmarkChange: (landmark: string) => void;
   onCoordinatesChange: (coords: { lat: number; lng: number } | undefined) => void;
-  error?: string;
+  error?: string | undefined;
 }
 
 export function LocationPicker({

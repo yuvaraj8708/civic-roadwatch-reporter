@@ -42,11 +42,11 @@ export const Route = createFileRoute("/report")({
 });
 
 interface FormErrors {
-  issueType?: string;
-  description?: string;
-  address?: string;
-  contactEmail?: string;
-  photo?: string;
+  issueType?: string | undefined;
+  description?: string | undefined;
+  address?: string | undefined;
+  contactEmail?: string | undefined;
+  photo?: string | undefined;
 }
 
 function ReportPage() {

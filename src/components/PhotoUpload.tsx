@@ -9,7 +9,7 @@ interface PhotoUploadProps {
   photoDataUrl: string | undefined;
   photoName: string | undefined;
   onChange: (dataUrl: string | undefined, fileName: string | undefined) => void;
-  error?: string;
+  error?: string | undefined;
 }
 
 export function PhotoUpload({ photoDataUrl, photoName, onChange, error }: PhotoUploadProps) {
